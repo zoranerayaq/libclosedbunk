@@ -27,20 +27,33 @@ void is_even() {
     (void)even;
 }
 
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int frost_maple();
-extern "C" void quiet_beacon();
-extern "C" void quiet_kite();
-extern "C" void serene_haven();
-extern "C" void ivory_summit();
+extern "C" void noble_kite();
+extern "C" void bright_compass();
 
 int main() {
     bit_flip();
     leading_zeros();
     digit_count();
     is_even();
-    quiet_beacon();
-    quiet_kite();
-    serene_haven();
-    ivory_summit();
+    mod_cycle();
+    char_frequency();
+    noble_kite();
+    bright_compass();
     return frost_maple();
 }
